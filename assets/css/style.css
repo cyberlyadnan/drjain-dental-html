@@ -31,6 +31,17 @@
   --section-space-sm: clamp(32px, 4vw, 48px);
   --header-height: 80px;
 
+  /* Buttons — scale down on smaller screens via responsive.css */
+  --btn-pad-y: 12px;
+  --btn-pad-x: 22px;
+  --btn-font: 0.875rem;
+  --btn-lg-pad-y: 14px;
+  --btn-lg-pad-x: 28px;
+  --btn-lg-font: 0.9375rem;
+  --btn-sm-pad-y: 9px;
+  --btn-sm-pad-x: 16px;
+  --btn-sm-font: 0.8125rem;
+
   /* Type */
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
@@ -156,18 +167,22 @@ section.hero {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 14px 28px;
+  gap: 6px;
+  padding: var(--btn-pad-y) var(--btn-pad-x);
   font-family: var(--font-alt);
-  font-size: 0.9rem;
+  font-size: var(--btn-font);
   font-weight: 600;
   letter-spacing: 0.02em;
   border-radius: var(--radius-sm);
-  transition: all var(--t-base);
+  transition: background var(--t-fast), border-color var(--t-fast), color var(--t-fast), box-shadow var(--t-fast), transform var(--t-fast);
   white-space: nowrap;
   border: 1.5px solid transparent;
   cursor: pointer;
+  line-height: 1.25;
+  min-height: 44px;
+  max-width: 100%;
 }
+.btn i { font-size: 1em; flex-shrink: 0; }
 .btn-primary {
   background: var(--primary);
   color: #fff;
@@ -207,9 +222,26 @@ section.hero {
   border-color: var(--surface);
 }
 .btn-light:hover { background: transparent; color: #fff; border-color: #fff; }
-.btn-sm { padding: 10px 20px; font-size: 0.82rem; }
-.btn-lg { padding: 16px 36px; font-size: 1rem; }
+.btn-sm {
+  padding: var(--btn-sm-pad-y) var(--btn-sm-pad-x);
+  font-size: var(--btn-sm-font);
+  min-height: 38px;
+}
+.btn-lg {
+  padding: var(--btn-lg-pad-y) var(--btn-lg-pad-x);
+  font-size: var(--btn-lg-font);
+  min-height: 46px;
+}
 .btn-block { width: 100%; }
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.btn-row .btn { flex: 0 1 auto; }
+.btn-row.center { justify-content: center; }
 
 .link-arrow {
   display: inline-flex;

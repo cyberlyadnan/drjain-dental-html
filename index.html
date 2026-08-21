@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Dr Jain's Super Speciality | Premium Dental & Facial Aesthetics in Pitampura, Delhi</title>
 <meta name="description" content="Specialist-led dental and facial aesthetic care in Pitampura, Delhi. Dental implants, root canal treatment, clear aligners, PRP, hydra facial and more by Dr Rajnish K. Jain and Dr Pratibha Jain." />
 <link rel="canonical" href="https://www.drjaindentalclinic.com/" />
@@ -73,7 +73,7 @@
           <a href="service-detail.html?service=dental-implants">Dental Implants</a>
           <a href="service-detail.html?service=root-canal">Root Canal Treatment</a>
           <a href="service-detail.html?service=clear-aligners">Clear Aligners</a>
-          <a href="service-detail.html?service=fixed-crowns">Fixed Crowns</a>
+          <a href="service-detail.html?service=crowns">Fixed Crowns</a>
           <a href="dental-treatments.html#dentures">Dentures</a>
           <a href="dental-treatments.html#pediatric">Pediatric Dentistry</a>
           <a href="dental-treatments.html#whitening">Teeth Whitening</a>
@@ -162,12 +162,8 @@
         <div class="eyebrow">Dr Jain's Super Speciality</div>
         <h1>Advanced Care.<br><em>Confident Smiles.</em></h1>
         <p class="hero-lead">Specialist-led dental and aesthetic care designed around precision, comfort and long-term results — in the heart of Pitampura, Delhi.</p>
-        <div class="hero-actions">
-          <a href="appointment.html" class="btn btn-primary btn-lg">Book Appointment <i class="bi bi-arrow-right"></i></a>
-          <a href="dental-treatments.html" class="btn btn-outline btn-lg">Explore Treatments</a>
-        </div>
       </div>
-      <div class="hero-visual reveal reveal-delay-2">
+      <div class="hero-visual reveal reveal-delay-1">
         <div class="hero-decor"></div>
         <img class="img-main" src="https://images.pexels.com/photos/6129500/pexels-photo-6129500.jpeg?auto=compress&cs=tinysrgb&h=1200&w=900" alt="Dr Rajnish K. Jain, dental surgeon at Dr Jain's Super Speciality clinic in Pitampura" width="900" height="1125" fetchpriority="high">
         <div class="hero-float-card">
@@ -175,6 +171,10 @@
           <h4>Trusted Dental Care</h4>
           <p>Two clinic locations with modern diagnostic support</p>
         </div>
+      </div>
+      <div class="hero-actions btn-grid-2 reveal reveal-delay-2">
+        <a href="appointment.html" class="btn btn-primary btn-lg">Book Appointment</a>
+        <a href="dental-treatments.html" class="btn btn-outline btn-lg">Explore Treatments</a>
       </div>
     </div>
   </div>
@@ -243,25 +243,70 @@
 </section>
 
 <!-- ===== DENTAL CARE SECTION ===== -->
-<section>
+<section class="dental-showcase-section">
   <div class="container">
     <div class="text-center section-header reveal">
       <div class="eyebrow center">02 — Dental Care</div>
       <h2 class="section-title centered">Complete Dental Care, Thoughtfully Delivered.</h2>
+      <p class="muted section-lead">From preventive care to full-mouth rehabilitation — explore our most requested treatments.</p>
     </div>
-    <div class="service-editorial mt-4">
+    <div class="service-editorial">
       <div class="service-feature-card reveal">
         <img src="https://images.pexels.com/photos/6502305/pexels-photo-6502305.jpeg?auto=compress&cs=tinysrgb&h=900&w=700" alt="Dental implant treatment at Dr Jain's clinic" width="700" height="875" loading="lazy">
         <div class="overlay-content">
           <span class="tag tag-accent">Featured Treatment</span>
-          <h3 style="margin-top:10px">Dental Implants</h3>
+          <h3>Dental Implants</h3>
           <p>Restore function and confidence with implant-supported tooth replacement planned using OPG X-ray.</p>
           <a href="service-detail.html?service=dental-implants" class="btn btn-light btn-sm">Explore Dental Implants <i class="bi bi-arrow-right"></i></a>
         </div>
       </div>
-      <div class="reveal reveal-delay-1">
-        <div class="service-list-grid" id="dental-mini-grid"></div>
-        <a href="dental-treatments.html" class="link-arrow mt-3" style="display:inline-flex">View All Treatments <i class="bi bi-arrow-right"></i></a>
+      <div class="dental-showcase-side">
+        <div class="dental-showcase-head">
+          <h3>Popular Treatments</h3>
+          <span class="dental-showcase-count">6 services</span>
+        </div>
+        <div class="service-list-grid" id="dental-mini-grid">
+          <a href="service-detail.html?service=root-canal" class="service-mini">
+            <div class="service-mini-top"><span class="num">01</span><span class="tag">Endodontic</span></div>
+            <h4>Painless Root Canal Treatment</h4>
+            <p>Modern endodontic care focused on patient comfort.</p>
+            <span class="service-mini-link">Learn more <i class="bi bi-arrow-right"></i></span>
+          </a>
+          <a href="service-detail.html?service=clear-aligners" class="service-mini">
+            <div class="service-mini-top"><span class="num">02</span><span class="tag">Orthodontic</span></div>
+            <h4>Clear Aligners</h4>
+            <p>Discreet orthodontic aligners for a straighter smile.</p>
+            <span class="service-mini-link">Learn more <i class="bi bi-arrow-right"></i></span>
+          </a>
+          <a href="service-detail.html?service=crowns" class="service-mini">
+            <div class="service-mini-top"><span class="num">03</span><span class="tag">Restorative</span></div>
+            <h4>Fixed Crowns</h4>
+            <p>Custom crowns crafted to blend with your natural teeth.</p>
+            <span class="service-mini-link">Learn more <i class="bi bi-arrow-right"></i></span>
+          </a>
+          <a href="service-detail.html?service=pediatric" class="service-mini">
+            <div class="service-mini-top"><span class="num">04</span><span class="tag">Pediatric</span></div>
+            <h4>Pediatric Dentistry</h4>
+            <p>Gentle dental care tailored for children.</p>
+            <span class="service-mini-link">Learn more <i class="bi bi-arrow-right"></i></span>
+          </a>
+          <a href="service-detail.html?service=whitening" class="service-mini">
+            <div class="service-mini-top"><span class="num">05</span><span class="tag">Cosmetic</span></div>
+            <h4>Teeth Whitening</h4>
+            <p>Brighten your smile with supervised whitening.</p>
+            <span class="service-mini-link">Learn more <i class="bi bi-arrow-right"></i></span>
+          </a>
+          <a href="service-detail.html?service=laser" class="service-mini">
+            <div class="service-mini-top"><span class="num">06</span><span class="tag">Surgical</span></div>
+            <h4>Laser Dentistry</h4>
+            <p>Minimally invasive procedures using dental lasers.</p>
+            <span class="service-mini-link">Learn more <i class="bi bi-arrow-right"></i></span>
+          </a>
+        </div>
+        <a href="dental-treatments.html" class="dental-showcase-cta">
+          <span>View All Treatments</span>
+          <i class="bi bi-arrow-right"></i>
+        </a>
       </div>
     </div>
   </div>
@@ -506,7 +551,7 @@
     <div class="cta-section reveal">
       <h2>Your Care Starts With<br>A Conversation.</h2>
       <p>Tell us what you need and our team can help you find the right next step.</p>
-      <div class="cta-actions">
+      <div class="cta-actions btn-grid-2">
         <a href="appointment.html" class="btn btn-accent btn-lg">Book Appointment <i class="bi bi-arrow-right"></i></a>
         <a href="tel:+919910065989" class="btn btn-light btn-lg js-phone-primary"><i class="bi bi-telephone"></i> Call Clinic</a>
         <a href="#" class="btn btn-light btn-lg js-whatsapp"><i class="bi bi-whatsapp"></i> WhatsApp</a>
@@ -574,58 +619,6 @@
 
 <script src="assets/js/data.js" defer></script>
 <script src="assets/js/main.js" defer></script>
-<script>
-(function(){
-  const d = window.clinicData;
-  if (!d) return;
-  document.addEventListener('DOMContentLoaded', () => {
-    // Dental mini grid
-    const dg = document.getElementById('dental-mini-grid');
-    if (dg) {
-      const featured = d.dentalServices.filter(s => !s.featured).slice(0, 8);
-      dg.innerHTML = featured.map((s, i) =>
-        `<a href="dental-treatments.html" class="service-mini">
-          <div class="num">0${i+1}</div>
-          <h4>${s.name}</h4>
-          <p>${s.desc}</p>
-        </a>`).join('');
-    }
-    // Aesthetics grid
-    const ag = document.getElementById('aesthetics-grid');
-    if (ag) {
-      ag.innerHTML = d.aestheticServices.slice(0, 6).map(s =>
-        `<div class="aesthetic-card">
-          <div class="img-wrap"><img src="${s.image}" alt="${s.name}" loading="lazy"></div>
-          <div class="aesthetic-body"><h4>${s.name}</h4><p>${s.desc}</p></div>
-        </div>`).join('');
-    }
-    // Gallery preview
-    const gp = document.getElementById('gallery-preview');
-    if (gp) {
-      gp.innerHTML = d.images.gallery.slice(0, 6).map((g, i) =>
-        `<div class="gallery-item${i===0?' tall':''}">
-          <img src="${g.src}" alt="${g.alt}" loading="lazy">
-          <div class="gallery-overlay"><i class="bi bi-arrows-fullscreen"></i></div>
-        </div>`).join('');
-    }
-    // Blog preview
-    const bp = document.getElementById('blog-preview');
-    if (bp) {
-      bp.innerHTML = d.blogs.slice(0, 3).map(b => {
-        const date = new Date(b.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
-        return `<article class="blog-card">
-          <div class="img-wrap"><img src="${b.image}" alt="${b.title}" loading="lazy"></div>
-          <div class="blog-body">
-            <div class="blog-meta"><span class="tag">${b.category}</span> <span>${date}</span></div>
-            <h4>${b.title}</h4>
-            <p>${b.excerpt}</p>
-            <a href="blog-detail.html" class="link-arrow">Read article <i class="bi bi-arrow-right"></i></a>
-          </div>
-        </article>`;
-      }).join('');
-    }
-  });
-})();
-</script>
+<script src="assets/js/pages.js" defer></script>
 </body>
 </html>

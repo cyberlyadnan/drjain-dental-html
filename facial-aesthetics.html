@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Facial Aesthetics | Dr Jain's Super Speciality, Pitampura</title>
 <meta name="description" content="Refined facial aesthetic care in Pitampura, Delhi — PRP hair, vampire facial, hydra facial, chemical peels, laser hair removal, botox, fillers and more." />
 <link rel="canonical" href="https://www.drjaindentalclinic.com/facial-aesthetics.html" />
@@ -84,7 +84,10 @@
 
 <section class="aesthetics-section">
   <div class="container">
-    <div class="text-center mb-4 reveal"><div class="eyebrow center">Our Treatments</div><h2 class="serif" style="font-size:clamp(1.8rem,4vw,2.8rem)">Explore Aesthetic Services</h2></div>
+    <div class="text-center section-header reveal">
+      <div class="eyebrow center">Our Treatments</div>
+      <h2 class="section-title centered">Explore Aesthetic Services</h2>
+    </div>
     <div class="aesthetics-grid" id="aesthetics-full-grid"></div>
   </div>
 </section>
@@ -112,7 +115,7 @@
     <div class="cta-section reveal">
       <h2>Begin Your Aesthetic Journey</h2>
       <p>Book a consultation to discuss which treatments are right for your skin and goals.</p>
-      <div class="cta-actions"><a href="appointment.html" class="btn btn-accent btn-lg">Book Appointment <i class="bi bi-arrow-right"></i></a><a href="tel:+919910065006" class="btn btn-light btn-lg js-phone-pratibha"><i class="bi bi-telephone"></i> Call Dr Pratibha</a></div>
+      <div class="cta-actions btn-grid-2"><a href="appointment.html" class="btn btn-accent btn-lg">Book Appointment</a><a href="tel:+919910065006" class="btn btn-light btn-lg js-phone-pratibha"><i class="bi bi-telephone"></i> Call Dr Pratibha</a></div>
     </div>
   </div>
 </section>
@@ -137,21 +140,6 @@
 
 <script src="assets/js/data.js" defer></script>
 <script src="assets/js/main.js" defer></script>
-<script>
-(function(){
-  const d = window.clinicData;
-  if (!d) return;
-  document.addEventListener('DOMContentLoaded', () => {
-    const grid = document.getElementById('aesthetics-full-grid');
-    if (grid) {
-      grid.innerHTML = d.aestheticServices.map(s =>
-        `<div class="aesthetic-card" id="${s.name.toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,'')}">
-          <div class="img-wrap"><img src="${s.image}" alt="${s.name}" loading="lazy"></div>
-          <div class="aesthetic-body"><h4>${s.name}</h4><p>${s.desc}</p></div>
-        </div>`).join('');
-    }
-  });
-})();
-</script>
+<script src="assets/js/pages.js" defer></script>
 </body>
 </html>

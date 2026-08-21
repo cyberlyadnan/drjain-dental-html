@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Dental Treatments | Dr Jain's Super Speciality, Pitampura</title>
 <meta name="description" content="Complete dental care in Pitampura, Delhi — implants, root canal treatment, clear aligners, crowns, dentures, pediatric dentistry, laser dentistry and more." />
 <link rel="canonical" href="https://www.drjaindentalclinic.com/dental-treatments.html" />
@@ -106,7 +106,7 @@
     <div class="cta-section reveal">
       <h2>Not Sure Which Treatment You Need?</h2>
       <p>Book a consultation and our team will help you find the right path forward.</p>
-      <div class="cta-actions"><a href="appointment.html" class="btn btn-accent btn-lg">Book Appointment <i class="bi bi-arrow-right"></i></a><a href="contact.html" class="btn btn-light btn-lg">Ask a Question</a></div>
+      <div class="cta-actions btn-grid-2"><a href="appointment.html" class="btn btn-accent btn-lg">Book Appointment</a><a href="contact.html" class="btn btn-light btn-lg">Ask a Question</a></div>
     </div>
   </div>
 </section>
@@ -131,34 +131,6 @@
 
 <script src="assets/js/data.js" defer></script>
 <script src="assets/js/main.js" defer></script>
-<script>
-(function(){
-  const d = window.clinicData;
-  if (!d) return;
-  document.addEventListener('DOMContentLoaded', () => {
-    const grid = document.getElementById('dental-services-grid');
-    const filters = document.getElementById('service-filters');
-    let cat = 'All';
-    function slug(s) { return s.toLowerCase().replace(/[^a-z]+/g,'-').replace(/^-|-$/g,''); }
-    function render() {
-      const items = cat === 'All' ? d.dentalServices : d.dentalServices.filter(s => s.category === cat);
-      grid.innerHTML = items.map(s =>
-        `<a href="service-detail.html?service=${slug(s.name)}" class="aesthetic-card" style="text-decoration:none;color:inherit">
-          <div class="img-wrap"><img src="${s.image}" alt="${s.name}" loading="lazy"></div>
-          <div class="aesthetic-body"><span class="tag" style="margin-bottom:8px;display:inline-block">${s.category}</span><h4>${s.name}</h4><p>${s.desc}</p></div>
-        </a>`).join('');
-    }
-    filters.querySelectorAll('.gallery-filter').forEach(btn => {
-      btn.addEventListener('click', () => {
-        cat = btn.dataset.cat;
-        filters.querySelectorAll('.gallery-filter').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        render();
-      });
-    });
-    render();
-  });
-})();
-</script>
+<script src="assets/js/pages.js" defer></script>
 </body>
 </html>

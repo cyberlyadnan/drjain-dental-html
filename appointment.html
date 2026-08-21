@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Book Appointment | Dr Jain's Super Speciality, Pitampura</title>
+<meta name="description" content="Book a dental or aesthetic appointment at Dr Jain's Super Speciality in Pitampura, Delhi." />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23123C35'/><text x='50' y='68' font-size='52' font-family='serif' fill='%23C9A96E' text-anchor='middle' font-weight='bold'>J</text></svg>" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<header class="site-header scrolled" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">J</span><span class="logo-text">Dr Jain's<small>Super Speciality</small></span></a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <div class="nav-item"><a href="about.html" class="nav-link">About</a></div>
+      <div class="nav-item"><a href="dental-treatments.html" class="nav-link">Dental Care</a></div>
+      <div class="nav-item"><a href="facial-aesthetics.html" class="nav-link">Aesthetic Care</a></div>
+      <div class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></div>
+      <div class="nav-item"><a href="blogs.html" class="nav-link">Insights</a></div>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+919910065989" class="header-call js-phone-primary"><i class="bi bi-telephone"></i> Call</a>
+      <button class="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="overlay"></div>
+<aside class="mobile-drawer" aria-label="Mobile navigation">
+  <div class="drawer-header"><span class="logo"><span class="logo-mark">J</span> <span class="logo-text">Dr Jain's</span></span><button class="drawer-close" aria-label="Close menu"><i class="bi bi-x-lg"></i></button></div>
+  <nav class="drawer-nav">
+    <div class="drawer-item"><a href="index.html" class="drawer-link">Home</a></div>
+    <div class="drawer-item"><a href="about.html" class="drawer-link">About</a></div>
+    <div class="drawer-item"><a href="dental-treatments.html" class="drawer-link">Dental Treatments</a></div>
+    <div class="drawer-item"><a href="facial-aesthetics.html" class="drawer-link">Facial Aesthetics</a></div>
+    <div class="drawer-item"><a href="contact.html" class="drawer-link">Contact</a></div>
+  </nav>
+  <div class="drawer-footer"><a href="tel:+919910065989" class="btn btn-outline js-phone-primary"><i class="bi bi-telephone"></i> Call Clinic</a></div>
+</aside>
+
+<main>
+<section class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb"><a href="index.html">Home</a> <i class="bi bi-chevron-right"></i> <span class="current">Book Appointment</span></nav>
+    <div class="eyebrow">Appointments</div>
+    <h1>Book your visit.</h1>
+    <p>Fill in the form below and our team will confirm your preferred date and time.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container container-narrow">
+    <form id="appointment-form" class="card" style="padding:clamp(24px,4vw,40px)">
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="appt-name">Full Name <span class="req">*</span></label>
+          <input class="form-control" id="appt-name" name="name" type="text" required>
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="appt-phone">Phone <span class="req">*</span></label>
+          <input class="form-control" id="appt-phone" name="phone" type="tel" data-validate="phone" required>
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="appt-email">Email</label>
+          <input class="form-control" id="appt-email" name="email" type="email" data-validate="email">
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="preferred-date">Preferred Date <span class="req">*</span></label>
+          <input class="form-control" id="preferred-date" name="date" type="date" data-validate="date" required>
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="clinic-select">Clinic Location <span class="req">*</span></label>
+          <select class="form-control" id="clinic-select" name="clinic" required></select>
+          <span class="form-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="service-select">Treatment</label>
+          <select class="form-control" id="service-select" name="service"></select>
+        </div>
+        <div class="form-group full">
+          <label for="appt-message">Message</label>
+          <textarea class="form-control" id="appt-message" name="message" placeholder="Tell us about your concern or preferred time"></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Submit Request <i class="bi bi-arrow-right"></i></button>
+    </form>
+    <div id="appointment-form-success" class="form-success hidden">
+      <i class="bi bi-check-circle"></i>
+      <h3>Request Received</h3>
+      <p>Thank you. Our team will contact you shortly to confirm your appointment.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p>&copy; 2026 Dr Jain's Super Speciality. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="whatsapp-float js-whatsapp" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<div class="mobile-sticky-bar"><div class="sticky-actions"><a href="tel:+919910065989" class="call js-phone-primary"><i class="bi bi-telephone"></i> Call</a><a href="#" class="whatsapp js-whatsapp"><i class="bi bi-whatsapp"></i> WhatsApp</a><a href="appointment.html" class="book"><i class="bi bi-calendar"></i> Book</a></div></div>
+
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/booking.js" defer></script>
+</body>
+</html>

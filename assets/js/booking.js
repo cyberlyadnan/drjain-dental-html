@@ -3,7 +3,6 @@
 (function () {
   'use strict';
 
-  const d = window.clinicData;
   const appointments = [];
 
   function validateField(field) {
@@ -62,12 +61,10 @@
         return;
       }
 
-      // Collect data (prepared for future PHP integration)
       const data = {};
       fields.forEach(f => { data[f.name] = f.value.trim(); });
       appointments.push(data);
 
-      // Show success state
       form.style.display = 'none';
       const successEl = document.getElementById(formId + '-success');
       if (successEl) {
@@ -79,10 +76,11 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    const d = window.clinicData;
+
     setupForm('appointment-form', 'Appointment request received. We will contact you shortly.');
     setupForm('contact-form', 'Message sent. We will get back to you soon.');
 
-    // Populate service select
     const serviceSelect = document.getElementById('service-select');
     if (serviceSelect && d) {
       const services = [];
@@ -92,18 +90,15 @@
         services.map(s => `<option value="${s}">${s}</option>`).join('');
     }
 
-    // Populate clinic select
     const clinicSelect = document.getElementById('clinic-select');
     if (clinicSelect && d && d.locations) {
       clinicSelect.innerHTML = '<option value="">Select a clinic</option>' +
         d.locations.map(l => `<option value="${l.name}">${l.name}</option>`).join('');
     }
 
-    // Set min date to today
     const dateField = document.getElementById('preferred-date');
     if (dateField) {
-      const today = new Date().toISOString().split('T')[0];
-      dateField.min = today;
+      dateField.min = new Date().toISOString().split('T')[0];
     }
   });
 })();

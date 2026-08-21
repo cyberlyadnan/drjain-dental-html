@@ -3,10 +3,9 @@
 (function () {
   'use strict';
 
-  const d = window.clinicData;
-  if (!d || !d.images || !d.images.gallery) return;
-
   document.addEventListener('DOMContentLoaded', () => {
+    const d = window.clinicData;
+    if (!d || !d.images || !d.images.gallery) return;
     const grid = document.getElementById('gallery-grid');
     const filterBar = document.getElementById('gallery-filters');
     if (!grid) return;
